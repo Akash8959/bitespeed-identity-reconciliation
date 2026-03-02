@@ -85,7 +85,7 @@ CREATE TABLE contact (
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Akash8959/bitespeed-identity-reconciliation
 cd bitespeed-identity-reconciliation
 ```
 
@@ -122,7 +122,7 @@ http://localhost:3000
 ## 🌍 Hosted Endpoint
 
 ```
-https://your-app-name.onrender.com/identify
+https://bitespeed-identity-reconciliation-1-xd81.onrender.com/identify
 ```
 
 ---
